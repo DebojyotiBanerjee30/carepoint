@@ -1,0 +1,210 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "email": "admin@carepoint.com",
+      "password": "mock-password",
+      "role": "admin",
+      "isFirstLogin": false,
+      "isActive": true
+    },
+    {
+      "id": "user_002",
+      "email": "amit@carepoint.com",
+      "password": "mock-password",
+      "role": "doctor",
+      "isFirstLogin": true,
+      "isActive": true
+    },
+    {
+      "id": "user_003",
+      "email": "rahul@example.com",
+      "password": "mock-password",
+      "role": "patient",
+      "isFirstLogin": false,
+      "isActive": true
+    },
+    {
+      "id": "user_004",
+      "email": "priya@carepoint.com",
+      "password": "mock-password",
+      "role": "doctor",
+      "isFirstLogin": true,
+      "isActive": true
+    }
+  ],
+  "patients": [
+    {
+      "id": "patient_001",
+      "userId": "user_003",
+      "fullName": "Rahul Sharma",
+      "phone": "9876543210",
+      "dateOfBirth": "1998-05-15",
+      "gender": "male",
+      "address": "Bankura, West Bengal",
+      "createdAt": "2026-12-01T10:00:00Z"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doctor_001",
+      "userId": "user_002",
+      "specializationId": "spec_001",
+      "availabilityId": "availability_001",
+      "fullName": "Dr. Amit Sharma",
+      "qualification": "MBBS, MD Cardiology",
+      "experience": 12,
+      "consultationFee": 700,
+      "bio": "Experienced cardiologist specializing in preventive heart care.",
+      "isAvailable": true
+    },
+    {
+      "id": "doctor_002",
+      "userId": "user_004",
+      "specializationId": "spec_002",
+      "availabilityId": "availability_002",
+      "fullName": "Dr. Priya Das",
+      "qualification": "MBBS, MD Dermatology",
+      "experience": 8,
+      "consultationFee": 500,
+      "bio": "Dermatologist focused on skin health and treatment.",
+      "isAvailable": true
+    }
+  ],
+  "specializations": [
+    {
+      "id": "spec_001",
+      "name": "Cardiology",
+      "description": "Diagnosis and treatment of heart-related conditions"
+    },
+    {
+      "id": "spec_002",
+      "name": "Dermatology",
+      "description": "Diagnosis and treatment of skin conditions"
+    },
+    {
+      "id": "spec_003",
+      "name": "Neurology",
+      "description": "Diagnosis and treatment of nervous system disorders"
+    },
+    {
+      "id": "spec_004",
+      "name": "Orthopedics",
+      "description": "Treatment of bone, joint and muscle conditions"
+    },
+    {
+      "id": "spec_005",
+      "name": "Pediatrics",
+      "description": "Medical care for infants, children and adolescents"
+    }
+  ],
+  "availability": [
+    {
+      "id": "availability_001",
+      "weeklySchedule": [
+        {
+          "day": "Monday",
+          "startTime": "09:00",
+          "endTime": "17:00"
+        },
+        {
+          "day": "Tuesday",
+          "startTime": "09:00",
+          "endTime": "17:00"
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "09:00",
+          "endTime": "17:00"
+        },
+        {
+          "day": "Thursday",
+          "startTime": "09:00",
+          "endTime": "17:00"
+        },
+        {
+          "day": "Friday",
+          "startTime": "09:00",
+          "endTime": "17:00"
+        }
+      ],
+      "unavailableDates": ["2026-12-25"]
+    },
+    {
+      "id": "availability_002",
+      "weeklySchedule": [
+        {
+          "day": "Monday",
+          "startTime": "10:00",
+          "endTime": "16:00"
+        },
+        {
+          "day": "Wednesday",
+          "startTime": "10:00",
+          "endTime": "16:00"
+        },
+        {
+          "day": "Friday",
+          "startTime": "10:00",
+          "endTime": "16:00"
+        }
+      ],
+      "unavailableDates": []
+    }
+  ],
+  "appointments": [
+    {
+      "id": "appointment_001",
+      "patientId": "patient_001",
+      "doctorId": "doctor_001",
+      "appointmentDate": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "status": "confirmed",
+      "reason": "Regular heart checkup",
+      "cancelledAt": null,
+      "cancellationReason": null,
+      "cancelledBy": null,
+      "createdAt": "2026-12-02T10:00:00Z"
+    },
+    {
+      "id": "appointment_002",
+      "patientId": "patient_001",
+      "doctorId": "doctor_002",
+      "appointmentDate": "2026-12-08",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "status": "confirmed",
+      "reason": "Skin consultation",
+      "cancelledAt": null,
+      "cancellationReason": null,
+      "cancelledBy": null,
+      "createdAt": "2026-12-02T10:15:00Z"
+    },
+    {
+      "id": "appointment_003",
+      "patientId": "patient_001",
+      "doctorId": "doctor_001",
+      "appointmentDate": "2026-11-20",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "status": "completed",
+      "reason": "Regular heart checkup",
+      "cancelledAt": null,
+      "cancellationReason": null,
+      "cancelledBy": null,
+      "createdAt": "2026-11-15T10:00:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review_001",
+      "appointmentId": "appointment_003",
+      "patientId": "patient_001",
+      "doctorId": "doctor_001",
+      "rating": 5,
+      "comment": "Excellent consultation! The doctor was very helpful.",
+      "createdAt": "2026-11-20T11:00:00Z"
+    }
+  ]
+}
